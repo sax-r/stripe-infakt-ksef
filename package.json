@@ -1,0 +1,12 @@
+{
+  "name": "stripe-infakt-ksef",
+  "private": true,
+  "type": "module",
+  "description": "Stripe -> inFakt -> KSeF: faktury z płatności w n8n (kod węzłów, wgrywanie przez API, testy)",
+  "scripts": {
+    "test": "node test.mjs && node test-reczna.mjs && node koszty/test.mjs && node koszty/test-bez-pdf.mjs && node partia/test-partia.mjs"
+  },
+  "devDependencies": {
+    "luxon": "^3.5.0"
+  }
+}

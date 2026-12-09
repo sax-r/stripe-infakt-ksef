@@ -1,0 +1,13 @@
+node_modules/
+.env
+.webhook_path*
+.ntfy_temat
+*.json.local
+# pliki z prawdziwymi danymi, ktore tworza skrypty pomocnicze
+porownanie-*.json
+weryfikacja.html
+podglad-wynik.json
+parowanie.json
+platnosci-*.json
+backfill*.json
+backup-wf-*.json
